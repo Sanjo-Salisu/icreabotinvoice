@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Salisu Labs — Invoice</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="invoice-container">
+  
+  <header>
+    <div>
+      <h1>ICREABOT</h1>
+      <p>Premium Web Development</p>
+    </div>
+    <div class="status">Awaiting Payment</div>
+  </header>
+
+  <section class="client">
+    <p><strong>Client:</strong> <span id="clientName">Mazima</span></p>
+    <p><strong>Invoice #:</strong> <span id="invoiceNumber">1043</span></p>
+    <p><strong>Date:</strong> <span id="date"></span></p>
+  </section>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Service</th>
+        <th>Price</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Frontend Development</td>
+        <td>₦50,000</td>
+      </tr>
+      <tr>
+        <td>Backend Development</td>
+        <td>₦50,000</td>
+      </tr>
+      <tr>
+        <td>Deployment & Hosting</td>
+        <td>$6 / month</td>
+      </tr>
+      <tr>
+        <td>Domain Name (1 Year)</td>
+        <td>$12</td>
+      </tr>
+      <tr>
+        <td>Maintenance & Support</td>
+        <td>₦10,000</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="total">
+    <h2>Total (NGN)</h2>
+    <p>₦110,000</p>
+
+    <h2>Recurring (USD)</h2>
+    <p>$18</p>
+  </div>
+
+  <div class="buttons">
+    <button class="pay" onclick="window.location.href='payment.html'">Pay Now</button>
+    <button><a href="iCreabotinvoice.pdf" download>Download Invoice</a></button>
+
+  </div>
+
+  <footer>
+    <p>Salisu Oluwasanjo — Web Developer</p>
+    <p>icreabot</p>
+  </footer>
+
+</div>
+
+<script src="script.js">document.getElementById("date").innerText = new Date().toDateString();
+
+
+</script>
+
+</body>
+</html>
